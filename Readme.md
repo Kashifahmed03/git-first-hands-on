@@ -3,3 +3,9 @@
 This is my first GitHub repository.
 Practicing basic Git commands.
 ``
+
+## Learning Progress
+- Git init
+- Git add
+- Git commit
+- Git push
