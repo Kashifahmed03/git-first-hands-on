@@ -9,9 +9,3 @@ Practicing basic Git commands.
 - Git add
 - Git commit
 - Git push
-
-## One more sample
-- Git init
-- Git add
-- Git commit
-- Git push
